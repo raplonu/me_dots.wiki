@@ -14,3 +14,29 @@ gitdot config --local status.showUntrackedFiles no
 gitdot checkout
 ```
 
+## Fish plugin
+
+```fish
+curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
+fisher install matchai/spacefish
+fisher install PatrickF1/fzf.fish
+fisher install danhper/fish-ssh-agent
+fisher install nickeb96/puffer-fish
+fisher install meaningful-ooo/sponge
+```
+
+Require:
+
+- fzf
+- fd
+- bat
+
+## [Virtualfish](https://github.com/justinmayer/virtualfish)
+
+```fish
+python -m pip install virtualfish
+vf install
+```
+
+
+
