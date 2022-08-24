@@ -21,6 +21,7 @@ curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
 fisher install matchai/spacefish
 fisher install PatrickF1/fzf.fish
 fisher install danhper/fish-ssh-agent
+fisher install sei40kr/fish-ranger-cd
 fisher install nickeb96/puffer-fish
 fisher install meaningful-ooo/sponge
 ```
@@ -30,6 +31,7 @@ Require:
 - fzf
 - fd
 - bat
+- ranger
 
 ## [Virtualfish](https://github.com/justinmayer/virtualfish)
 
