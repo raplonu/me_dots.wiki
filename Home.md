@@ -9,7 +9,7 @@ end
 ```
 
 ```bash
-git clone --bare git@github.com:raplonu/me_dots.git workspace/perso/me_dots.git
+git clone --bare git@github.com:raplonu/me_dots.git ~/workspace/perso/me_dots.git
 gitdot config --local status.showUntrackedFiles no
 gitdot checkout
 ```
